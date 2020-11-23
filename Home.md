@@ -1,4 +1,4 @@
-# Demeter : Intelligence for CAST Imaging
+# 🌱 Demeter : Intelligence for CAST Imaging
 
 ## Description 
 

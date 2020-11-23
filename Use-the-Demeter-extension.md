@@ -43,7 +43,7 @@ CALL demeter.removeTags();
 ```  
 
 ## Alterate the knowledge base & choose what Use Case should be solved
-Check the "How to enrich the configuration page"
+Check the ["Enrich the extension" page](https://github.com/CAST-Extend/com.castsoftware.uc.demeter/wiki/Enrich-the-extension)
 
 ## Save the actual state of the knowledge base
 If during the use of the procedure, you have made some changes on the knowledge base, it's strongly recommend to save these changes.

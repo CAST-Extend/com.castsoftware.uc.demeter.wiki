@@ -17,7 +17,8 @@ After this operation, you'll have to restart your Neo4J instance. The service to
   
 💡 If you try to replace an existing plugin file, you'll have to stop the instance first.
 
-:warning: Don't forget to allow this extension in your Neo4j configuration file. For more information, please refer to the [official documentation](https://neo4j.com/docs/operations-manual/4.1/security/securing-extensions/)
+:warning: Don't forget to allow this extension in your Neo4j configuration file. Add 'demeter.*' in the whitelist.
+For more information, please refer to the [official documentation](https://neo4j.com/docs/operations-manual/4.1/security/securing-extensions/)
 
 ### Step 4 : Import the knowledge base 
 

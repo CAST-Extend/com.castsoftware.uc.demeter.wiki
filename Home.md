@@ -12,11 +12,11 @@ The Tagging-Extension comes as an extension for the Neo4j Database with its own 
 
 ## How to install the extension
 
-_For more information, please refer to the ["Install the extension" page](https://github.com/Makunda/Demeter/wiki/Install-the-extension)_
+_For more information, please refer to the ["Install the extension" page](https://github.com/CAST-Extend/com.castsoftware.uc.demeter/wiki/Install-the-extension)_
 
 ## How to use the extension
 
-_For more information, please refer to the ["Implemented functionalities" page](https://github.com/Makunda/Demeter/wiki/Implemented-functionalities)_
+_For more information, please refer to the ["Use the Demeter Extension" page](https://github.com/CAST-Extend/com.castsoftware.uc.demeter/wiki/Use-the-Demeter-extension)_
 
 ## Imaging supported version 
 

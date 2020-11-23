@@ -1,0 +1,31 @@
+# Install the Demeter Extension
+
+### Step 1 : Download the extension  
+Download the extension either from this repository or [CAST Extend](https://extend.castsoftware.com/)  
+The extension comes as a Nupkg.
+
+### Step 2 : Extract the extension from the Nupkg 
+The Nupkg acts like a basic archive. It wrapped the extension's materials. It can be unzipped with any archive manager like 7Zip, etc.
+Once the archive is extracted, you should now see two files :  
+* The Demeter extension for Neo4j as a JAR file
+* Another zip named "Configuration.zip" containing the knowledge base of the extension ( Do not unzip it, the file will be processed in this format )
+
+### Step 3 : Install the Neo4j extension 
+Take the .jar package named 'demeter-%VERSION%.jar' in the extracted archive. Drag & drop this file in the Neo4j plugin folder ( By default this folder is located in %CAST IMAGING INSTALLATION FOLDER%\neo4j\plugins )
+
+After this operation, you'll have to restart your Neo4J instance. The service to restart is labeled "CAST Imaging System - Neo4j Graph Database"  
+  
+💡 If you try to replace an existing plugin file, you'll have to stop the instance first.
+
+:warning: Don't forget to allow this extension in your Neo4j configuration file. For more information, please refer to the [official documentation](https://neo4j.com/docs/operations-manual/4.1/security/securing-extensions/)
+
+### Step 4 : Import the knowledge-base 
+
+Once the extension is installed, the first step will be to import the knowledge-base.  
+Open your navigator and type the url of your Neo4j Server ( for a local installation, the server should be under [localhost:7474](http://localhost:7474/) ). A Neo4j web browser console should now be displayed asking you to log into the system. Log into it. By default credentials are _neo4j/imaging_.  
+:warning: If the 'log tile' is not showing up, type `:server connect` to open it.
+After this step, type `CALL tagging.import("C:/Users/Jhon/PATH_TO_KNOWLEDGE_BASE/knowledge-base_2020_11_20_145956.zip")`.
+If the operation is successful, the knowledge-base is now correctly loaded and ready to be executed
+
+### Following steps
+Please refer to the How to use Demeter page

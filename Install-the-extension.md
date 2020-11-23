@@ -28,4 +28,4 @@ After this step, type `CALL tagging.import("C:/Users/Jhon/PATH_TO_KNOWLEDGE_BASE
 If the operation is successful, the knowledge-base is now correctly loaded and ready to be executed
 
 ### Following steps
-Please refer to the How to use Demeter page
+Please refer to the [How to use the Demeter Extension](https://github.com/CAST-Extend/com.castsoftware.uc.demeter/wiki/Use-the-Demeter-extension) page.

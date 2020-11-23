@@ -20,5 +20,5 @@ _For more information, please refer to the ["Use the Demeter Extension" page](ht
 
 ## Imaging supported version 
 
-The estension is supported by any version of Imaging >= 2.0.0-beta5. 
+The estension is supported by any version of Imaging >= 2.0.0-beta5.  
 It necessitates the version 4.0 or superior of the Neo4j database 

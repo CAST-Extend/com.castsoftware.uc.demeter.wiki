@@ -10,6 +10,12 @@ Furthermore, the extension includes a module to generate a report based on what 
 
 The Tagging-Extension comes as an extension for the Neo4j Database with its own enriched knowledge database.
 
+## Compatibility
+### CAST Imaging compatibility
+This extension was tested on CAST Imaging 2.0 & 2.1.0.  
+It necessitates the version 4.0 or superior of the Neo4j database 
+
+
 ## How to install the extension
 
 _For more information, please refer to the ["Install the extension" page](https://github.com/CAST-Extend/com.castsoftware.uc.demeter/wiki/Install-the-extension)_
@@ -18,7 +24,21 @@ _For more information, please refer to the ["Install the extension" page](https:
 
 _For more information, please refer to the ["Use the Demeter Extension" page](https://github.com/CAST-Extend/com.castsoftware.uc.demeter/wiki/Use-the-Demeter-extension)_
 
-## Imaging supported version 
 
-The estension is supported by any version of Imaging >= 2.0.0-beta5.  
-It necessitates the version 4.0 or superior of the Neo4j database 
+## Known issues
+None
+
+## Release Notes
+### Version 2.1.0 - Beta  
+- Daemon : Daemonized version of Demeter, allowing real-time  interaction with the user. The Daemon will perfom action and launch command in background, to make the UX more interactive.  
+- Level 5 Grouping. You can now group Level 5 nodes by adding a tag prefixed by  "Dmg_" to the object you want to group.   
+Node grouped together will form a new Level 5 with the name provided in parameter.
+### Version 2.0.0 
+- New knowledge base
+- DocumentIt support
+- Better report generation
+
+## Contributing to the project 
+
+Any help or recommendations regarding this project will be welcome and appreciated.
+Feel free to get in touch with me on Github!

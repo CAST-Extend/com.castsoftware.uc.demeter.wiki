@@ -26,7 +26,7 @@ _For more information, please refer to the ["Use the Demeter Extension" page](ht
 
 
 ## Known issues
-None
+- During an object's grouping, the new level created will have no icon
 
 ## Release Notes
 ### Version 2.1.0 - Beta  

@@ -24,7 +24,7 @@ For more information, please refer to the [official documentation](https://neo4j
 
 Once the extension is installed, the first step will be to import the knowledge-base.  
 Open your navigator and type the url of your Neo4j Server ( for a local installation, the server should be under [localhost:7474](http://localhost:7474/) ). A Neo4j web browser console should now be displayed asking you to log into the system. Log into it.  
-:warning: If the 'log tile' is not showing up, type `:server connect` to open it.
+:warning: If the 'log tile' is not showing up, type `:server connect` to open it. Please refer to your CAST Imaging administrator for more information on this login step and the required credentials.  
 After this step, type `CALL demeter.import("C:/Users/Jhon/PATH_TO_KNOWLEDGE_BASE/KnowledgeBase_timestamp.zip")`.
 Make sure to replace it with the correct value ( corresponding to the file download along the extension ).
 If the operation is successful, the knowledge base is now correctly loaded and ready to be executed.

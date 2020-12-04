@@ -29,10 +29,12 @@ _For more information, please refer to the ["Use the Demeter Extension" page](ht
 - During an object's grouping, the new level created will have no icon
 
 ## Release Notes
-### Version 2.1.0 - Beta  
+### Version 2.2.0
 - Daemon : Daemonized version of Demeter, allowing real-time  interaction with the user. The Daemon will perfom action and launch command in background, to make the UX more interactive.  
 - Level 5 Grouping. You can now group Level 5 nodes by adding a tag prefixed by  "Dmg_" to the object you want to group.   
-Node grouped together will form a new Level 5 with the name provided in parameter.
+Node grouped together will form a new Level 5 with the name provided in parameter, allowing extraction of frameworks to be displayed on the level 5 view
+- Microservices extraction, by grouping objects in a transaction. The microservice will be displayed on the level 5 view
+- Undo of your actions. You can through cypher command line undo the action made on the level 5 view, to get the original view back. 
 ### Version 2.0.0 
 - New knowledge base
 - DocumentIt support

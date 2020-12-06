@@ -13,8 +13,31 @@ Once your framework is identified, extract it in some simple steps :
 - Add a tag prefixed by _Dm_gl__ Example : _Dm_gl_My custom framework_ 
 ⚠️ _The name can contain letter and number._
 - Open the Neo4J cypher console ( by default, the server is running on [localhost:7474](http://localhost:7474/) ) and type : 
-    `CALL demeter.group.levels("MyApplication");`  
-💡 Replace "MyApplication" by the name of the application you are actually working on. You can find this information in CAST Imaging by looking at the URL displayed. Example : IMAGING_SERVER_ADDRESS/imaging/home/**MyApplication**/Applicationlayer/level/Level5.  
-⚠️ The name of the application is case-sensitive.  
-Then press enter, or click on the "launch icon" at the right of the console
-![Cypher command launch](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.demeter/master/doc/img/TypeGroupCommand.PNG)
+    `CALL demeter.group.levels("MyApplicationName");`  
+💡 Replace "MyApplicationName" by the name of the application you are actually working on. You can find this information in CAST Imaging by looking at the URL displayed. Example : IMAGING_SERVER_ADDRESS/imaging/home/**MyApplicationName**/Applicationlayer/level/Level5. ⚠️ The name of the application is case-sensitive.  
+Then press enter, or click on the "play button icon" at the very right of the console.
+
+    ![Cypher command launch](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.demeter/master/doc/img/TypeGroupCommand.PNG)  
+
+
+### Once it's done, the console should display a similar result :  
+ 
+
+![Cypher Result](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.demeter/master/doc/img/GroupResults.PNG)  
+
+
+🐞 If you don't see this result appear, please open an issue on Github and describe your operations.
+
+### If you now go back to the Level 5 view in CAST Imaging you should see your new framework :  
+
+
+![Grouped objects to new level 5](https://github.com/CAST-Extend/com.castsoftware.uc.demeter/blob/master/doc/img/GroupedFramework.PNG)
+
+
+## Undo your operation
+
+For some reasons, you may want to rollback your operations.
+To do this, go to the Neo4J cypher console ( by default, the server is running on [localhost:7474](http://localhost:7474/) ) and type :  
+`CALL demeter.undo.levels("MyApplicationName")`  
+⚠️ On large application, this operation can ask few minutes before completion  
+If the operation is successful, the Level 5 in CAST Imaging should be back to its original state

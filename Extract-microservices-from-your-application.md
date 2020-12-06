@@ -6,3 +6,6 @@ So we had to explode these monolithic applications into much smaller application
 With the power of Imaging and Demeter you'll have the good tools to empower you during this journey.
 Demeter offers the ability to group objects present in your biggest transactions under a single node, and helps you to quickly identify how to extract those transactions from your application, and turn them into independants microservices.
 
+## Group a transaction using demeter 
+
+

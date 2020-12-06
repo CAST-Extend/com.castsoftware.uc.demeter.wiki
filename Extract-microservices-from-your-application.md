@@ -8,4 +8,33 @@ Demeter offers the ability to group objects present in your biggest transactions
 
 ## Group a transaction using demeter 
 
+Once you identified the transaction to extract, go to the Transaction :  
+![CAST Imaging Transaction](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.demeter/master/doc/img/transaction.PNG)  
 
+Expand the transaction to display all the objects. Select all the objects in the transaction using the _selection tools_ ( Rectangle or Lasso tool ) and add a tag prefixed by _Dm_gl__ Example : _Dm_gl_My microservice_ The name after the prefix will be the name displayed in your new label  
+⚠️ _The name can contain spaces, letters and numbers._
+
+
+![Demeter Tag](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.demeter/master/doc/img/Microservice_tag.PNG)
+
+
+Open the Neo4J cypher console ( by default, the server is running on [localhost:7474](http://localhost:7474/) ) and type :  
+`CALL demeter.group.levels("MyApplicationName");`  
+
+💡 Replace "MyApplicationName" by the name of the application you are actually working on. You can find this information in CAST Imaging by looking at the URL displayed. Example : IMAGING_SERVER_ADDRESS/imaging/home/**MyApplicationName**/Applicationlayer/level/Level5. ⚠️ The name of the application is case-sensitive.  
+Then press enter, or click on the "play button icon" at the very right of the console.
+
+If the operation is successful, you should see your microservice on your CAST Imaging Level 5 view.  
+⚠️ Sometimes, you'll have to refresh your browser windows.  
+
+
+![Grouped Microservice](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.demeter/master/doc/img/GroupedMicroservice.PNG)
+
+## Undo your operations
+
+For some reasons, you may want to rollback your operations.
+To do this, go to the Neo4J cypher console ( by default, the server is running on [localhost:7474](http://localhost:7474/) ) and type :  
+`CALL demeter.undo.levels("MyApplicationName")`  
+  
+⚠️ On large application, this operation can ask few minutes before completion  
+If the operation is successful, the Level 5 in CAST Imaging should be back to its original state

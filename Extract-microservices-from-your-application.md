@@ -1,4 +1,4 @@
-## Have a better control over your applications and visualize micro-services
+## Have more control over your applications and visualize your micro-services  
 
 At the very beginning, we had the Monolith. Over the years, we have come to the conclusion that all these huge applications were hardly maintainable, but even more that they hardly fit the needs of today's market.
 So we had to explode these monolithic applications into much smaller applications and we found that it was difficult, time-consuming and, without a proper view of the application, almost impossible.

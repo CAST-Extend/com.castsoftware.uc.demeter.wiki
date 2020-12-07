@@ -12,7 +12,7 @@ Once your framework is identified, extract it in a few simple steps :
 - Select, using the Lasso selection tool ( recommend ) or the rectangle selection tool, the objects in your application that you want to extract
 - Add a tag prefixed by _Dm_gl__ Example : _Dm_gl_My custom framework_. You'll need to replace "My custom framework" by your framework / group name.  
 ⚠️ _The name can contain spaces, letters and numbers._
-- Open the Neo4J cypher console ( by default, the server is running on [localhost:7474](http://localhost:7474/) ) and type : 
+- Open the Neo4J cypher console ( by default, the server is running on [localhost:7474](http://localhost:7474/) ) and type :   
     `CALL demeter.group.levels("MyApplicationName");`  
 💡 Replace "MyApplicationName" by the name of the application you are actually working on. You can find this information in CAST Imaging by looking at the URL displayed. Example : IMAGING_SERVER_ADDRESS/imaging/home/**MyApplicationName**/Applicationlayer/level/Level5. ⚠️ The name of the application is case-sensitive.  
 Then press enter, or click on the "play button icon" at the very right of the console.

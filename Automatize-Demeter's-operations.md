@@ -7,7 +7,6 @@ The Demeter daemon is available as a compiled binary for Windows x64 Architectur
 For Linux and Mac OS users, you can find the source of the daemon on this Github, to compile it for your plateform.  
                      
 
-
 Options for the Daemon :                                                                                   
    -verbose : Print info level logs to stdout                                               
    -refresh int : Set a refresh rate for the daemon                                         

@@ -14,10 +14,11 @@ Once your framework is identified, extract it in a few simple steps :
 ⚠️ _The name can contain spaces, letters and numbers._
 - Open the Neo4J cypher console ( by default, the server is running on [localhost:7474](http://localhost:7474/) ) and type :   
     `CALL demeter.group.levels("MyApplicationName");`  
+
 💡 Replace "MyApplicationName" by the name of the application you are actually working on. You can find this information in CAST Imaging by looking at the URL displayed. Example : IMAGING_SERVER_ADDRESS/imaging/home/**MyApplicationName**/Applicationlayer/level/Level5. ⚠️ The name of the application is case-sensitive.  
 Then press enter, or click on the "play button icon" at the very right of the console.
 
-    ![Cypher command launch](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.demeter/master/doc/img/TypeGroupCommand.PNG)  
+![Cypher command launch](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.demeter/master/doc/img/TypeGroupCommand.PNG)  
 
 
 ### Once it's done, the console should display a similar result :  

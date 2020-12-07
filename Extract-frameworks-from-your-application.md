@@ -4,13 +4,13 @@ Custom frameworks are part of a company's development environment and it's impor
 
 ## Extract the framework under a new Level 5
 
-With demeter, extracting frameworks and display them on the Level 5 view is a matter of seconds. 
-Once your framework is identified, extract it in some simple steps :
+With demeter, extracting frameworks and displaying them on the Level 5 view is a matter of seconds. 
+Once your framework is identified, extract it in a few simple steps :
 
 ![Walkthrough framework extraction](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.demeter/master/doc/img/Level5Grouping.gif)
 
-- Select using the Lasso selection tool ( recommend ) or the rectangle selection tool the objects in your application that you want to extract
-- Add a tag prefixed by _Dm_gl__ Example : _Dm_gl_My custom framework_ 
+- Select, using the Lasso selection tool ( recommend ) or the rectangle selection tool, the objects in your application that you want to extract
+- Add a tag prefixed by _Dm_gl__ Example : _Dm_gl_My custom framework_. You'll need to replace "My custom framework" by your framework / group name.  
 ⚠️ _The name can contain spaces, letters and numbers._
 - Open the Neo4J cypher console ( by default, the server is running on [localhost:7474](http://localhost:7474/) ) and type : 
     `CALL demeter.group.levels("MyApplicationName");`  
@@ -26,7 +26,7 @@ Then press enter, or click on the "play button icon" at the very right of the co
 ![Cypher Result](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.demeter/master/doc/img/GroupResults.PNG)  
 
 
-🐞 If you don't see this result appear, please open an issue on Github and describe your operations.
+🐞 If you don't see this result appear, please open an issue on Github and describe the steps taken.
 
 ### If you now go back to the Level 5 view in CAST Imaging you should see your new framework :  
 

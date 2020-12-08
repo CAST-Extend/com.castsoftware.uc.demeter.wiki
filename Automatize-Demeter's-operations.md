@@ -42,6 +42,6 @@ It should look like this :
 }
 ```
 
-If you modified the credentials of your Neo4j instance, you can replace those values in the configuration file to let the Daemon access your database.  
+If you modified the credentials of your Neo4j instance, you can replace these values in the configuration file to let the Daemon access your database.  
 In the _url_ parameter you'll need to specify the URL of the Neo4j Bolt Server, which will be the URL of your Neo4J server with the port "7687" by default. 
 

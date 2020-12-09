@@ -7,6 +7,8 @@ In the Cypher console type :
 CALL demeter.set.outputDirectory("C:/Users/VALID_PATH/")
 ```
 
+If you changed the output directory, you may have to restart the CAST Imaging - Neo4j services, to take this modification in account.
+
 ## Extract statistics & generate report for your application
 ⚠️ _The Output Directory need to be set before this operation._  
 The Demeter extension allows you to quicly generate a report and get your applications insights.  

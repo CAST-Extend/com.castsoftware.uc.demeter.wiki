@@ -25,7 +25,7 @@ CALL demeter.statistics.highlights("Configuration_1", "Hades");
 ## Apply tags on your application
 Find and assign tags to objects in your applications. They can be easily found by searching with a "filtering by tags". For more information on how to retrieve Tags in CAST Imaging, please check the official [CAST Imaging documentation](https://doc.castsoftware.com/display/IMAGING/User+Guide+-+Search+for+items)  
 The knowledge base contains a list of use cases that can be either enabled or disabled depending on your needs. Each of these use cases will produce Tags  on your application's objects to allow you to quickly retrieve them in CAST Imaging. For example, the use case "Table Unused" will indicate to the extension to find all the SQL tables unused in your application and group those findings under the Tag "Demeter_Table unused".  
-Note that all the tags created by the extension are prefixed by "Dm_gl_".  
+Note that all the tags created by the extension are prefixed by "Demeter_".  
 
 >    @param ConfigurationName Name of the configuration ( by default, the name of the configuration is "Configuration_1" )
 >    @param ApplicationName Name of the application to process
@@ -62,10 +62,15 @@ CALL demeter.execute("Configuration_1", "Hades");
 
 For more information on the exporter, you can check the related repository's documentation [here](https://github.com/Makunda/Friendly-Neo4j-Exporter).
 
+## Select objects in CAST Imaging and create new Level 5 groups
+For more information on how to create new levels 5 in  CAST Imaging, please refer to the two pages :
+* [How to extract frameworks](https://github.com/CAST-Extend/com.castsoftware.uc.demeter/wiki/Extract-frameworks-from-your-application)
+* [How to extract microservices ](https://github.com/CAST-Extend/com.castsoftware.uc.demeter/wiki/Extract-microservices-from-your-application)
+
 ## Undo Demeter's operations on your application 
 ### Undo **ALL** merged levels 5 
 ⚠️ This operation will remove all the grouping operations done on one application
-To undo all the operations made on your application, launch the following cypher command
+To undo all the operations made on your application, launch the following cypher command: 
 ```python
 CALL demeter.undo.levels(String applicationName);
 ```  
@@ -75,7 +80,7 @@ CALL demeter.undo.levels("Hades");
 ```  
 
 ### Undo a specific merged level 5 
-To undo one specifi group you previously created to retrieve the old level 5 associated to this group, launch the following cypher command:
+To undo a specific group you have previously created and recover the old level 5 associated with this group, run the following cypher command:  
 ```python
 CALL demeter.undo.oneLevel(String applicationName, String levelName);
 ```  

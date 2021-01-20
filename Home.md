@@ -29,6 +29,11 @@ _For more information, please refer to the ["Use the Demeter Extension" page](ht
 - During an object's grouping, the new level created will have no icon
 
 ## Release Notes
+### Version 2.3.0
+- Module Grouping 
+- Enriched Demeter Configuration
+- Better API allowing a connection to the Atlas Web platform
+- Undo the Level grouping
 ### Version 2.2.0
 - Daemon : Daemonized version of Demeter, allowing real-time  interaction with the user. The Daemon will perfom action and launch command in background, to make the UX more interactive.  
 - Level 5 Grouping. You can now group Level 5 nodes by adding a tag prefixed by  "Dmg_" to the object you want to group.   

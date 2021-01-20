@@ -31,7 +31,6 @@ _For more information, please refer to the ["Use the Demeter Extension" page](ht
 ## Release Notes
 ### Version 2.3.0
 - Module Grouping 
-- Enriched Demeter Configuration
 - Better API allowing a connection to the Atlas Web platform
 - Undo the Level grouping
 ### Version 2.2.0

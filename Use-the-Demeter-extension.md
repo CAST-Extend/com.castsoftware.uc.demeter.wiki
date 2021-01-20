@@ -62,6 +62,10 @@ CALL demeter.execute("Configuration_1", "Hades");
 
 For more information on the exporter, you can check the related repository's documentation [here](https://github.com/Makunda/Friendly-Neo4j-Exporter).
 
+## Select objects in CAST Imaging and create new Modules groups:
+For more informations on how to create new modules in CAST Imaging, please refer to this page:
+* [How to extract modules](https://github.com/CAST-Extend/com.castsoftware.uc.demeter/wiki/Extract-a-new-module)
+
 ## Select objects in CAST Imaging and create new Level 5 groups
 For more information on how to create new levels 5 in  CAST Imaging, please refer to the two pages :
 * [How to extract frameworks](https://github.com/CAST-Extend/com.castsoftware.uc.demeter/wiki/Extract-frameworks-from-your-application)

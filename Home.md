@@ -29,6 +29,9 @@ _For more information, please refer to the ["Use the Demeter Extension" page](ht
 - During an object's grouping, the new level created will have no icon
 
 ## Release Notes
+### Version 2.3.3 : Hot fixes
+- Bug involving the change of path 
+- Atlas extension ready ✅ 
 ### Version 2.3.2 : Hot fixes 
 - Better API allowing a connection to the Atlas Web platform
 - Hot Fix : Application with a dash in the name are now processed correctly

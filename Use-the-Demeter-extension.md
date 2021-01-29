@@ -1,10 +1,10 @@
 ⚠️ Make sure the configuration is properly installed before proceeding further ( see the [Intallation page](https://github.com/CAST-Extend/com.castsoftware.uc.demeter/wiki/Install-the-extension) for more information )
 
 ## Configure the output directory
-To generate reports and get the statistics from your applications, you need to configure the directory where they will be exported. The path has to point on a valid and created directory ( Make sure you have access to this folder).    
+To generate reports and get the statistics from your applications, you need to configure the directory where they will be exported. The path has to point to the installation folder of Demeter Make sure you have access to this folder).    
 In the Cypher console type :  
 ```python
-CALL demeter.set.outputDirectory("C:/Users/VALID_PATH/")
+CALL demeter.set.workspace("C:/Users/VALID_PATH/")
 ```
 
 If you changed the output directory, you may have to restart the CAST Imaging - Neo4j services, to take this modification in account.

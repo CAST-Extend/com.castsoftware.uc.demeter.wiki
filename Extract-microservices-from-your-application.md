@@ -11,9 +11,12 @@ Demeter offers the ability to group objects present in your biggest transactions
 Once you identified the transaction to extract, go to the Transaction :  
 ![CAST Imaging Transaction](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.demeter/master/doc/img/transaction.PNG)  
 
-Expand the transaction to display all the objects. Select all the objects in the transaction using the _selection tools_ ( Rectangle or Lasso tool ) and add a tag prefixed by _Dm_gl__ Example : _Dm_gl_My microservice_ The name after the prefix will be the name displayed in your new label  
+Expand the transaction to display all the objects. Select all the objects in the transaction using the _selection tools_ ( Rectangle or Lasso tool ) and add a tag prefixed by _$l__ Example : _$l_My microservice_ The name after the prefix will be the name displayed in your new label  
 ⚠️ _The name can contain spaces, letters and numbers._
 
+>
+> ⚠️ Since Demeter 2.3.x The identifier for level grouping has been changed to **$l_**
+>
 
 ![Demeter Tag](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.demeter/master/doc/img/Microservice_tag.PNG)
 

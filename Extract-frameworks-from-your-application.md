@@ -10,7 +10,7 @@ Once your framework is identified, extract it in a few simple steps :
 ![Walkthrough framework extraction](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.demeter/master/doc/img/Level5Grouping.gif)
 
 - Select, using the Lasso selection tool ( recommend ) or the rectangle selection tool, the objects in your application that you want to extract
-- Add a tag prefixed by _Dm_gl__ Example : _Dm_gl_My custom framework_. You'll need to replace "My custom framework" by your framework / group name.  
+- Add a tag prefixed by _$l___ Example : _$l_My custom framework_. You'll need to replace "My custom framework" by your framework / group name.  
 ⚠️ _The name can contain spaces, letters and numbers._
 - Open the Neo4J cypher console ( by default, the server is running on [localhost:7474](http://localhost:7474/) ) and type :   
     `CALL demeter.group.levels("MyApplicationName");`  

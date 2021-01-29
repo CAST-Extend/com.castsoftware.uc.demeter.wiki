@@ -32,9 +32,9 @@ _For more information, please refer to the ["Use the Demeter Extension" page](ht
 ### Version 2.3.3 : Hot fixes
 - Bug involving the change of path 
 - Atlas extension ready ✅ 
-- The default grouping tags were changed : 
- - To group levels : $l_
- - To group modules : $m_
+- The default grouping tags were changed :   
+   - To group levels : $l_
+   - To group modules : $m_
 
 ### Version 2.3.2 : Hot fixes 
 - Better API allowing a connection to the Atlas Web platform

@@ -7,6 +7,10 @@ Custom frameworks are part of a company's development environment and it's impor
 With demeter, extracting frameworks and displaying them on the Level 5 view is a matter of seconds. 
 Once your framework is identified, extract it in a few simple steps :
 
+>
+> ⚠️ Since Demeter 2.3.x The identifier for level grouping has been changed to **$l_**
+>
+
 ![Walkthrough framework extraction](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.demeter/master/doc/img/Level5Grouping.gif)
 
 - Select, using the Lasso selection tool ( recommend ) or the rectangle selection tool, the objects in your application that you want to extract

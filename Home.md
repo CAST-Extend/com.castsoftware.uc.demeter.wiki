@@ -29,6 +29,11 @@ _For more information, please refer to the ["Use the Demeter Extension" page](ht
 - During an object's grouping, the new level created will have no icon
 
 ## Release Notes
+### Version 2.4.0 : Modules & Architecture views
+- You can now create Modules and architecture view in CAST Imaging with Demeter
+- Better API for the Atlas Extensions 
+- Various stability fix 
+
 ### Version 2.3.3 : Hot fixes
 - Bug involving the change of path 
 - Atlas extension ready ✅ 

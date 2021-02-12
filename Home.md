@@ -12,7 +12,7 @@ The Tagging-Extension comes as an extension for the Neo4j Database with its own 
 
 ## Compatibility
 ### CAST Imaging compatibility
-This extension was tested on CAST Imaging 2.0 & 2.1.0.  
+This extension was tested on CAST Imaging 2.0, 2.1.0 & 2.2.0 .  
 It necessitates the version 4.0 or superior of the Neo4j database 
 
 

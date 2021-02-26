@@ -36,7 +36,7 @@ For more information, please refer to the [official documentation](https://neo4j
 
 ## Step 4 : Import the Demeter Configuration
 
-#### 💡  After  _version 2.3.0_ this step should be automatically processed by the installer ( Follow the instructions under only if the installation failed, or if there is nos tags loaded). 
+#### 💡  After  _version 2.3.0_ this step should be automatically processed by the installer ( Follow the instructions below only if the installation failed, or if there is nos tags loaded). 
 
 Once the extension is installed, the first step will be to import the configuration.  
 Open your navigator and type the url of your Neo4j Server ( for a local installation, the server should be under [localhost:7474](http://localhost:7474/) ). A Neo4j web browser console should now be displayed asking you to log into the system. Log into it.  

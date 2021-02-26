@@ -6,10 +6,11 @@ The extension comes as a Nupkg.
 
 ## Step 2 : Extract the extension from the Nupkg 
 The Nupkg acts like a basic archive. It wrapped the extension's materials. It can be unzipped with any archive manager like 7Zip, etc.
-Once the archive is extracted, you should now see two files :  
-* The Demeter extension for Neo4j as a JAR file
-* A zip named "DemeterConfiguration_timestamp.zip" containing the configuration of the extension ( Do not unzip it, the file will be processed in this format ). The value of "timestamp", in the name of the zip file, is a variable that will change over the time. For example, "DemeterConfiguration_2020_11_23_165729.zip".
-* A last zip containing the Daemon _DMDaemon_v1.2.0.exe_ and its properties file
+Once the archive is extracted, you should now see one files under the  _content/_ folder:  
+* The license file of the extension
+* The Demeter extension as an EXE file
+This .EXE installer will deploy the workspace and all the files related to Demeter
+
 
 ## Step 3 : Install the Neo4j extension 
 ### _After 2.3.0_
